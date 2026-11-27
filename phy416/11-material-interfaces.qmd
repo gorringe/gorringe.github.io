@@ -1,0 +1,17 @@
+# Material interfaces and vector fields
+
+[Original Canvas module (PDF)](pdfs/11-material-interfaces.pdf)
+
+## Normal and tangential components
+
+Let $\widehat{\mathbf n}$ point from medium 1 to medium 2. Apply Gauss' law to a thin pillbox straddling the interface and apply the electrostatic circulation law to a narrow loop across it:
+$$
+\widehat{\mathbf n}\cdot(\mathbf E_2-\mathbf E_1)=\frac{\sigma_{\rm total}}{\epsilon_0},
+\qquad
+\widehat{\mathbf n}\times(\mathbf E_2-\mathbf E_1)=\mathbf 0.
+$$
+The normal component can jump by an amount set by the total surface charge density. The tangential component is continuous. In displacement-field form, the normal jump is $\widehat{\mathbf n}\cdot(\mathbf D_2-\mathbf D_1)=\sigma_f$.
+
+## Conductor surfaces
+
+Inside a conductor at electrostatic equilibrium the field vanishes. At its surface the exterior field is therefore normal. With vacuum outside and the normal directed outward, the exterior field immediately at the surface is $\sigma\widehat{\mathbf n}/\epsilon_0$. This relation lets you infer the surface charge on a slab, cylinder, or sphere from the exterior solution.

@@ -1,0 +1,19 @@
+# Multipole expansion and problem solving
+
+[Original Canvas module (PDF)](pdfs/09-multipole-expansion.pdf)
+
+## Expanding the distant potential
+
+For an observation point well outside a localized charge distribution, expand the Coulomb potential in powers of the source size divided by the distance $r$ from the chosen origin:
+$$
+\phi(\mathbf r)=\frac{1}{4\pi\epsilon_0}
+\left(\frac{Q}{r}+\frac{\mathbf p\cdot\widehat{\mathbf r}}{r^2}
++\text{terms of order }r^{-3}\text{ and smaller}\right),
+$$
+where $Q=\int dq'$ and $\mathbf p=\int\mathbf r'\,dq'$. The first two terms are the monopole and dipole. The quadrupole potential scales as $1/r^3$.
+
+## Choosing the leading term
+
+Look for cancellations using the symmetry of the distribution. For a neutral distribution with nonzero dipole moment, the $1/r^2$ term usually gives the leading far-field potential. On directions where its angular factor vanishes, higher terms can matter. Differentiating the leading potential gives the corresponding electric field.
+
+A small dipole in a slowly varying external field has interaction energy $-\mathbf p\cdot\mathbf E$ and torque $\mathbf p\times\mathbf E$. Use one dipole's far field as the external field for another to study how their interaction varies with separation and orientation.

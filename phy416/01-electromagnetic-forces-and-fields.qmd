@@ -1,0 +1,21 @@
+# Introduction to electromagnetic forces and fields
+
+[Original Canvas module (PDF)](pdfs/01-electromagnetic-forces-and-fields.pdf)
+
+## The Lorentz force
+
+Electromagnetism governs the structure of atoms and molecules and accounts for phenomena as varied as sunlight, electrical circuits, and the forces that bind ordinary matter. The electric and magnetic fields describe how a charge interacts with its surroundings at each point in space and time.
+
+For a particle of charge $q$ and velocity $\mathbf v$, the force at its position is
+$$
+\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B).
+$$
+The electric term can change the particle's speed. The magnetic term is perpendicular to its velocity and can bend its trajectory without doing work.
+
+## From static fields to electromagnetic waves
+
+In a uniform magnetic field, the velocity component perpendicular to the field produces circular motion with nonrelativistic angular frequency $\omega_c=|q|B/m$. A parallel velocity component keeps the particle moving along the field, producing a helix. The frequency's independence of the orbit radius is the principle behind the cyclotron.
+
+Observers in relative motion can decompose the electromagnetic interaction into different electric and magnetic contributions. The Lorentz force law has the same form in each inertial frame when the fields and particle motion are transformed together.
+
+Stationary charges and steady currents lead to electrostatics and magnetostatics. When fields vary with time, electric and magnetic fields can sustain a propagating wave that carries energy and momentum. The course first develops the static tools before tackling these coupled fields and the freedom to choose potentials for a given physical field.

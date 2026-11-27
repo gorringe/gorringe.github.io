@@ -1,0 +1,18 @@
+# Electrical properties of non-conducting materials
+
+[Original Canvas module (PDF)](pdfs/10-non-conducting-materials.pdf)
+
+## Polarization and bound charge
+
+An applied electric field can orient permanent dipoles or induce new dipole moments in a dielectric. The polarization $\mathbf P$ is the dipole moment per unit volume. A nonuniform polarization can create bound volume charge, and polarization at a surface can create bound surface charge:
+$$
+\rho_b=-\nabla\cdot\mathbf P,
+\qquad \sigma_b=\mathbf P\cdot\widehat{\mathbf n}.
+$$
+Here $\widehat{\mathbf n}$ points out of the dielectric. These charges contribute to the total field inside and outside the material.
+
+## Electric displacement
+
+Define $\mathbf D=\epsilon_0\mathbf E+\mathbf P$. Gauss' law then gives $\nabla\cdot\mathbf D=\rho_f$, where $\rho_f$ is the free charge density. This form helps when the free charge is specified and symmetry or boundary conditions constrain the fields.
+
+In a linear, isotropic dielectric, $\mathbf P=\epsilon_0\chi_e\mathbf E$ and $\mathbf D=\epsilon\mathbf E$, with $\epsilon=\epsilon_0(1+\chi_e)$. The susceptibility describes the strength of the material's polarization response.

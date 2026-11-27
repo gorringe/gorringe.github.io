@@ -1,0 +1,19 @@
+# Electric flux and Gauss' law
+
+[Original Canvas module (PDF)](pdfs/05-gauss-law.pdf)
+
+## Electric flux
+
+The electric flux through an oriented surface is $\int_S\mathbf E\cdot d\mathbf a$. Only the normal component contributes. For a uniform field over a flat area $A$, the flux is $EA\cos\theta$, where $\theta$ is measured from the normal.
+
+Gauss' law for a closed surface with outward orientation is
+$$
+\oint_{\partial V}\mathbf E\cdot d\mathbf a=\frac{Q_{\rm enc}}{\epsilon_0}.
+$$
+For a point charge centered in a sphere, the field's $1/r^2$ falloff exactly offsets the increase in area $4\pi r^2$. Charges outside the surface can affect the field through it, while their net contribution to the closed-surface flux is zero.
+
+## Using symmetry
+
+Choose a Gaussian surface on which symmetry fixes the field direction and makes its magnitude constant on the portions that contribute flux. Spheres, coaxial cylinders, and pillboxes serve spherical, cylindrical, and planar symmetry, respectively. For example, outside a spherically symmetric charge distribution the field is $\mathbf E=Q\widehat{\mathbf r}/(4\pi\epsilon_0 r^2)$.
+
+Combining the integral law with the divergence theorem gives the local relation $\nabla\cdot\mathbf E=\rho/\epsilon_0$. It can also be used to infer the local volume charge density from a known field.

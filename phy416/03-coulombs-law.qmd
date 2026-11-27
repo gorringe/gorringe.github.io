@@ -1,0 +1,22 @@
+# Electric charge, Coulomb's Law and superposition principle
+
+[Original Canvas module (PDF)](pdfs/03-coulombs-law.pdf)
+
+## Charge and the inverse-square law
+
+Charge is conserved. A proton carries $+e$ and an electron carries $-e$, where $e\simeq1.602\times10^{-19}\,\mathrm C$. Opposite charges attract and like charges repel. Coulomb's torsion-balance measurements established how the electrostatic force depends on charge and separation.
+
+For two point charges, let $\mathbf R$ point from source charge $q_1$ to test charge $q_2$. The force on $q_2$ is
+$$
+\mathbf F_{2\leftarrow 1}=\frac{1}{4\pi\epsilon_0}\frac{q_1q_2}{R^2}\widehat{\mathbf R}.
+$$
+The force is central, so it produces zero torque about the source. Electrical forces between constituents of nearly neutral matter largely cancel, which helps explain why gravity dominates on astronomical scales.
+
+## Superposition
+
+Sum the forces from individual charges as vectors. For a continuous distribution replace the sum by an integral and use $dq=\lambda\,d\ell$, $dq=\sigma\,da$, or $dq=\rho\,dV$ for line, surface, or volume charge. For a test charge $q$ at $\mathbf r$,
+$$
+\mathbf F(\mathbf r)=\frac{q}{4\pi\epsilon_0}
+\int \frac{\mathbf r-\mathbf r'}{|\mathbf r-\mathbf r'|^3}\,dq'.
+$$
+Use symmetry to identify components that cancel before integrating. Charged rods, sheets, and spheres offer different opportunities to choose coordinates and simplify the vector sum.

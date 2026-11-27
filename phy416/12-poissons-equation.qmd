@@ -1,0 +1,17 @@
+# Poisson's equation and its solution
+
+[Original Canvas module (PDF)](pdfs/12-poissons-equation.pdf)
+
+## From charge to a boundary-value problem
+
+Substitute $\mathbf E=-\nabla\phi$ into Gauss' law in vacuum to obtain Poisson's equation:
+$$
+\nabla^2\phi=-\frac{\rho}{\epsilon_0}.
+$$
+In a charge-free region this reduces to Laplace's equation, $\nabla^2\phi=0$. The differential equations are especially useful when some of the charges are induced and their distribution is unknown. For a point charge inside a grounded conducting box, prescribe the point charge as the source and $\phi=0$ on the box walls. The boundary data determine the solution in the interior.
+
+## Images and separation of variables
+
+For a point charge above a grounded plane, introduce a fictitious opposite charge at the reflected position. The two potentials cancel on the plane. In the physical half-space the image lies outside the region and the potential has the correct source and boundary value. Uniqueness then identifies it as the physical solution there.
+
+Separation of variables is useful when the coordinates align with the boundaries. In a rectangular conducting channel, write the potential as a sum of separated modes. Zero-potential walls select the transverse sine modes, and the remaining boundary values determine their coefficients.

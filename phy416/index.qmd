@@ -1,0 +1,3 @@
+# About this book {.unnumbered}
+
+These twelve chapters follow the order of the PHY 416 Canvas modules. They introduce electromagnetic forces and vector calculus, then develop electrostatics from Coulomb’s law through Poisson’s equation. Each chapter presents the main ideas and equations and links to the original Canvas PDF.

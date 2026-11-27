@@ -26,6 +26,11 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
       - name: Render website
         run: quarto render
+      - name: Render PHY 416 book
+        run: |
+          quarto render phy416
+          mkdir -p _site/phy416
+          cp -R phy416/_book/. _site/phy416/
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
