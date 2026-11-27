@@ -20,7 +20,7 @@ website:
         text: Home
       - section: "Physics"
         contents:
-          - href: /phy416/index.html
+          - href: /phy416-book/index.html
             text: PHY 416 Electromagnetism
           - href: posts/first-physics-book/index.qmd
             text: Physics beginnings

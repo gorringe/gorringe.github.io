@@ -29,8 +29,8 @@ jobs:
       - name: Render PHY 416 book
         run: |
           quarto render phy416
-          mkdir -p _site/phy416
-          cp -R phy416/_book/. _site/phy416/
+          mkdir -p _site/phy416-book
+          cp -R phy416/_book/. _site/phy416-book/
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:

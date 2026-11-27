@@ -7,7 +7,7 @@ project:
 book:
   title: "PHY 416 Electromagnetism"
   author: "Tim Gorringe"
-  site-url: https://gorringe.github.io/phy416/
+  site-url: https://gorringe.github.io/phy416-book/
   sidebar:
     search: true
     tools:
