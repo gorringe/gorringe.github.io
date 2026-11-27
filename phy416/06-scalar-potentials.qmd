@@ -1,20 +1,5 @@
 # Conservative forces, curless fields and scalar potentials
 
-[Original Canvas module (PDF)](pdfs/06-scalar-potentials.pdf)
+[Open original Canvas PDF](pdfs/06-scalar-potentials.pdf)
 
-## Potential differences
-
-The electrostatic field is conservative. Its integral around a closed path vanishes, so a potential difference depends only on the endpoints:
-$$
-\phi(B)-\phi(A)=-\int_A^B\mathbf E\cdot d\boldsymbol\ell,
-\qquad \mathbf E=-\nabla\phi.
-$$
-Where the field is nonzero, it is perpendicular to equipotential surfaces and points toward decreasing potential. Adding a common constant to $\phi$ leaves the field unchanged. This freedom lets us choose a convenient zero.
-
-## Calculating with a scalar
-
-For a point charge with zero potential at infinity, $\phi(r)=q/(4\pi\epsilon_0r)$. A localized charge distribution gives
-$$
-\phi(\mathbf r)=\frac{1}{4\pi\epsilon_0}\int\frac{dq'}{|\mathbf r-\mathbf r'|}.
-$$
-Add the scalar contributions first, then differentiate to recover the vector field. This is often convenient for rods, spheres, and dipoles. For idealized sources that extend to infinity, such as an infinite charged sheet, use a finite reference point and calculate potential differences.
+![Canvas PDF page 1 of 1](pages/06-scalar-potentials/page-01.png){.img-fluid width=100%}

@@ -1,19 +1,7 @@
 # Electromagnetic fields as force mediators
 
-[Original Canvas module (PDF)](pdfs/04-fields-as-force-mediators.pdf)
+[Open original Canvas PDF](pdfs/04-fields-as-force-mediators.pdf)
 
-## Fields and local interactions
+![Canvas PDF page 1 of 2](pages/04-fields-as-force-mediators/page-01.png){.img-fluid width=100%}
 
-A field describes how a source can influence another object across space. The source establishes the field, and a test charge responds to the field at its own position. The electric field is the electric force per unit positive test charge, $\mathbf E=\mathbf F_{\rm electric}/q$. The field of a point charge is radial, directed outward for positive charge and inward for negative charge, with magnitude proportional to $1/r^2$.
-
-A field line is tangent to $\mathbf E$ at each point along it. In drawings, more closely spaced lines indicate a stronger field. The field at any location can be computed from the sources before choosing the charge that will sample it.
-
-## Dipoles and waves
-
-A dipole consists of charges $+q$ and $-q$ separated by displacement $\mathbf d$ from the negative charge to the positive charge. Its moment is $\mathbf p=q\mathbf d$. Far from the dipole, the leading electric field is
-$$
-\mathbf E(\mathbf r)\simeq\frac{3\widehat{\mathbf r}(\mathbf p\cdot\widehat{\mathbf r})-\mathbf p}{4\pi\epsilon_0r^3}.
-$$
-The field points along $\mathbf p$ on the dipole axis and opposite $\mathbf p$ in the equatorial plane. The faster falloff reflects cancellation between the two monopole contributions.
-
-Time-dependent fields can carry energy and momentum through empty space. Visible light is an example of an electromagnetic wave. Classical fields also provide a starting point for the modern field description of matter and interactions.
+![Canvas PDF page 2 of 2](pages/04-fields-as-force-mediators/page-02.png){.img-fluid width=100%}

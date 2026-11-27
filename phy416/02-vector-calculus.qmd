@@ -1,21 +1,7 @@
 # Vector calculus, calculus theorems, and coordinate systems
 
-[Original Canvas module (PDF)](pdfs/02-vector-calculus.pdf)
+[Open original Canvas PDF](pdfs/02-vector-calculus.pdf)
 
-## Local and integral descriptions
+![Canvas PDF page 1 of 2](pages/02-vector-calculus/page-01.png){.img-fluid width=100%}
 
-A vector field assigns a vector to every point. The divergence $\nabla\cdot\mathbf A$ describes local outward flux per unit volume. The curl $\nabla\times\mathbf A$ describes local circulation per unit area, with its direction set by the right-hand rule. For a scalar $f$, the gradient $\nabla f$ points in the direction of fastest increase, and the scalar Laplacian is $\nabla^2 f=\nabla\cdot\nabla f$.
-
-For a volume $V$ and an oriented surface $S$, the divergence theorem and Stokes' theorem give
-$$
-\int_V \nabla\cdot\mathbf A\,dV=\oint_{\partial V}\mathbf A\cdot d\mathbf a,
-\qquad
-\int_S (\nabla\times\mathbf A)\cdot d\mathbf a=\oint_{\partial S}\mathbf A\cdot d\boldsymbol\ell.
-$$
-Orient $\partial V$ outward and orient $\partial S$ by the right-hand rule. The gradient theorem similarly relates a line integral of $\nabla f$ to the difference of $f$ at the endpoints.
-
-## Potentials and coordinate systems
-
-The curl of a gradient and the divergence of a curl vanish. In electrostatics we write $\mathbf E=-\nabla\phi$, and a magnetic vector potential gives $\mathbf B=\nabla\times\mathbf A$. The Laplacian of $\phi$ will relate the potential to its charge sources.
-
-Choose coordinates that follow the symmetry. Planar problems often favor Cartesian coordinates, cylinders favor cylindrical coordinates, and spheres favor spherical coordinates. Their volume elements are $dx\,dy\,dz$, $s\,ds\,d\varphi\,dz$, and $r^2\sin\theta\,dr\,d\theta\,d\varphi$, respectively. The scale factors and directions of the unit vectors also matter when taking derivatives or integrating vectors.
+![Canvas PDF page 2 of 2](pages/02-vector-calculus/page-02.png){.img-fluid width=100%}

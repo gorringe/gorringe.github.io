@@ -3,6 +3,7 @@ project:
   output-dir: _book
   resources:
     - pdfs/*.pdf
+    - pages/**/*.png
 
 book:
   title: "PHY 416 Electromagnetism"
@@ -32,5 +33,3 @@ book:
 format:
   html:
     theme: cosmo
-    html-math-method: mathjax
-    toc: true

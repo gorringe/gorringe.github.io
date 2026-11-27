@@ -1,22 +1,5 @@
 # Electrical energy and charge distributions
 
-[Original Canvas module (PDF)](pdfs/07-electrical-energy.pdf)
+[Open original Canvas PDF](pdfs/07-electrical-energy.pdf)
 
-## Work and assembly
-
-When a charge moves through a potential difference, its potential energy changes by $\Delta U=q\Delta\phi$ and the electrostatic field does work $-\Delta U$. This work is path-independent, so the net work on a charge around a closed path is zero.
-
-Imagine assembling a distribution by bringing its charges in one at a time. Each new charge contributes its charge times the potential from those already in place. For discrete charges the result is a sum over distinct pairs,
-$$
-U=\frac{1}{4\pi\epsilon_0}\sum_{i<j}\frac{q_iq_j}{r_{ij}}.
-$$
-The same assembly idea applies to a lattice or a continuous charged sphere.
-
-## Energy in fields and capacitors
-
-For a smooth localized charge density in vacuum with $\phi$ vanishing at infinity, the energy has two equivalent forms:
-$$
-U=\frac12\int\rho\phi\,dV
-=\frac{\epsilon_0}{2}\int |\mathbf E|^2\,dV.
-$$
-The second expression identifies the vacuum field energy density as $\epsilon_0|\mathbf E|^2/2$. For a capacitor, $U=Q^2/(2C)=C(\Delta\phi)^2/2$. At fixed charge, the force along a mechanical coordinate can be found from the negative derivative of this energy with respect to that coordinate. With the voltage fixed by a source, include the energy exchanged with the source.
+![Canvas PDF page 1 of 1](pages/07-electrical-energy/page-01.png){.img-fluid width=100%}

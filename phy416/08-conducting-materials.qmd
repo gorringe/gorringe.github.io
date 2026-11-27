@@ -1,13 +1,5 @@
 # Electrical properties of conducting materials
 
-[Original Canvas module (PDF)](pdfs/08-conducting-materials.pdf)
+[Open original Canvas PDF](pdfs/08-conducting-materials.pdf)
 
-## Electrostatic equilibrium
-
-A conductor contains mobile charges. In an applied field they redistribute until the induced field cancels the applied field throughout the conducting material. The equilibrium interior has $\mathbf E=0$, each connected conductor is an equipotential, and excess charge resides on surfaces. Any tangential field at the surface would drive further charge motion, so the field just outside is normal.
-
-## Potential coefficients and capacitance
-
-For an assembly of conductors of fixed geometry, the potential of conductor $i$ is a linear combination of the conductor charges, $\phi_i=\sum_j P_{ij}Q_j$, for a specified potential reference. The coefficients $P_{ij}$ depend on geometry and the surrounding medium.
-
-For two conductors with equal and opposite charges, the capacitance is $C=Q/\Delta\phi$. For parallel plates in vacuum with area $A$ and separation $d$, neglecting fringing gives $C=\epsilon_0 A/d$. For long coaxial cylinders of radii $a$ and $b>a$, the corresponding capacitance per unit length is $2\pi\epsilon_0/\ln(b/a)$. In each case, use the field between the conductors to compute their potential difference.
+![Canvas PDF page 1 of 1](pages/08-conducting-materials/page-01.png){.img-fluid width=100%}
