@@ -1,0 +1,177 @@
+---
+title: "Separation of Variables for Laplace's Equation"
+subtitle: "Cartesian solutions, boundary conditions, and complex separation constants"
+---
+
+## Why seek separable solutions?
+
+In a charge-free region, the electrostatic potential satisfies Laplace's equation,
+
+$$
+\nabla^2 V=0.
+$$
+
+In two-dimensional Cartesian coordinates,
+
+$$
+\frac{\partial^2 V}{\partial x^2}+\frac{\partial^2 V}{\partial y^2}=0.
+$$
+
+We seek solutions of the form $V(x,y)=X(x)Y(y)$. This is not an assertion that every solution is one product. Linearity permits superposition of separable solutions; completeness of the basis permits suitable boundary data to be represented; and uniqueness identifies the resulting solution.
+
+## The separated equations
+
+Substitution and division by $XY$, wherever nonzero, give
+
+$$
+\boxed{\frac{X''}{X}=-\frac{Y''}{Y}=-\lambda.}
+$$
+
+Each side depends on a different independent variable, so both must be constant. Thus
+
+$$
+X''+\lambda X=0,\qquad Y''-\lambda Y=0.
+$$
+
+## Real separation constants
+
+For $\lambda=k^2>0$,
+
+$$
+X=A\cos kx+B\sin kx,\qquad Y=Ce^{ky}+De^{-ky}.
+$$
+
+For $\lambda=-k^2<0$,
+
+$$
+X=Ae^{kx}+Be^{-kx},\qquad Y=C\cos ky+D\sin ky.
+$$
+
+For $\lambda=0$,
+
+$$
+X=A+Bx,\qquad Y=C+Dy.
+$$
+
+The zero mode must be included whenever the boundary conditions permit it. The sign of the separation constant is determined by the boundary conditions, not by Laplace's equation alone.
+
+## Example: a semi-infinite channel
+
+Consider $0<x<a$, $y>0$, with grounded sides and prescribed bottom potential:
+
+$$
+V(0,y)=V(a,y)=0,\qquad V(x,0)=f(x),\qquad
+V(x,y)\to0\quad(y\to\infty).
+$$
+
+The side conditions require $X(0)=X(a)=0$. Nontrivial modes have
+
+$$
+\lambda_n=(n\pi/a)^2,\qquad X_n=\sin(n\pi x/a),\qquad n=1,2,\ldots.
+$$
+
+Decay at infinity selects $Y_n=e^{-n\pi y/a}$. Superposition gives
+
+$$
+\boxed{V(x,y)=\sum_{n=1}^{\infty}A_n\sin(n\pi x/a)e^{-n\pi y/a}}
+$$
+
+with Fourier coefficients
+
+$$
+A_n=\frac{2}{a}\int_0^a f(x)\sin(n\pi x/a)\,dx.
+$$
+
+Completeness of the Fourier sine basis enables us to represent suitable boundary data. The electrostatic uniqueness theorem then identifies this constructed solution as the solution of the boundary-value problem.
+
+If the channel instead extends in the $x$ direction, with grounded boundaries at fixed $y$, negative $\lambda$ is the natural choice in our convention.
+
+## Why the channel eigenvalues are real and positive
+
+Consider
+
+$$
+-X''=\lambda X,\qquad X(0)=X(a)=0.
+$$
+
+Even allowing $X$ and $\lambda$ to be complex, multiply by $X^*$ and integrate:
+
+$$
+-\int_0^a X^*X''\,dx=\lambda\int_0^a|X|^2\,dx.
+$$
+
+Integration by parts and the endpoint conditions give
+
+$$
+\boxed{\lambda=\frac{\int_0^a|X'|^2\,dx}{\int_0^a|X|^2\,dx}>0.}
+$$
+
+The eigenvalues are real and positive because of the self-adjoint, positive boundary-value operator, not because of Laplace's equation alone.
+
+## Real, imaginary and complex separation constants
+
+Writing $\lambda=k^2$ is convenient but can conceal the possible signs.
+
+- Real nonzero $k$ corresponds to positive $\lambda$.
+- Purely imaginary $k=i\kappa$ corresponds to negative $\lambda$.
+- Genuinely complex $k$ gives complex $\lambda$.
+
+Without boundary conditions, Laplace's equation permits complex separated solutions. For example,
+
+$$
+\widetilde V=e^{ikx}e^{-ky}
+$$
+
+is harmonic for any complex $k$. Its real and imaginary parts are independently harmonic because Laplace's equation is linear with real coefficients.
+
+Even for real $k$, the complex exponential basis $e^{\pm ikx}$ and trigonometric basis $\cos kx,\sin kx$ are equivalent by Euler's formula. Using complex functions does not imply a complex separation constant.
+
+### A purely imaginary separation constant
+
+Consider
+
+$$
+X''-i\mu X=0,\qquad Y''+i\mu Y=0,\qquad \mu>0.
+$$
+
+With $\alpha=\sqrt{\mu/2}$ the characteristic roots are
+
+$$
+r_X=\pm(1+i)\alpha,\qquad r_Y=\pm(1-i)\alpha.
+$$
+
+The general separated factors are
+
+$$
+X=Ae^{(1+i)\alpha x}+Be^{-(1+i)\alpha x},
+$$
+
+$$
+Y=Ce^{(1-i)\alpha y}+De^{-(1-i)\alpha y}.
+$$
+
+One product solution is
+
+$$
+\widetilde V=e^{\alpha(x+y)}e^{i\alpha(x-y)}.
+$$
+
+Its real and imaginary parts,
+
+$$
+V_1=e^{\alpha(x+y)}\cos[\alpha(x-y)],
+\qquad V_2=e^{\alpha(x+y)}\sin[\alpha(x-y)],
+$$
+
+are real harmonic functions. They exhibit exponential and sinusoidal dependence along mutually perpendicular directions rotated by 45 degrees from the original axes. They need not satisfy the channel boundary conditions.
+
+## Connections with complex analysis
+
+For $z=x+iy$, the real and imaginary parts of any analytic function $F(z)=U+iW$ satisfy Laplace's equation by the Cauchy–Riemann equations. For example, $F(z)=z^2$ gives $U=x^2-y^2$ and $W=2xy$.
+
+## Key points
+
+- A separable product is a special solution; superposition of a complete set can produce more general solutions.
+- The separation constants are equal and opposite. Their sign is not specified by Laplace's equation.
+- Standard self-adjoint boundary-value problems force real eigenvalues and may force a particular sign.
+- Complex exponential basis functions are useful even when the separation constant is real.
