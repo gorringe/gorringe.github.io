@@ -39,7 +39,7 @@ website:
 
   page-footer:
     left: "© Tim Gorringe"
-    center: "[About](about.qmd)"
+    center: "[About](/about.html)"
     right: "Built with [Quarto](https://quarto.org)."
 
 format:
