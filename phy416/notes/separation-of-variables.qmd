@@ -1,7 +1,8 @@
 ---
-title: "Separation of Variables for Laplace's Equation"
 subtitle: "Cartesian solutions, boundary conditions, and complex separation constants"
 ---
+
+# Separation of Variables for Laplace's Equation {.unnumbered}
 
 ## Why seek separable solutions?
 

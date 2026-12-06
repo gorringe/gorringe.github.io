@@ -17,18 +17,23 @@ book:
         text: Website home
   chapters:
     - index.qmd
-    - 01-electromagnetic-forces-and-fields.qmd
-    - 02-vector-calculus.qmd
-    - 03-coulombs-law.qmd
-    - 04-fields-as-force-mediators.qmd
-    - 05-gauss-law.qmd
-    - 06-scalar-potentials.qmd
-    - 07-electrical-energy.qmd
-    - 08-conducting-materials.qmd
-    - 09-multipole-expansion.qmd
-    - 10-non-conducting-materials.qmd
-    - 11-material-interfaces.qmd
-    - 12-poissons-equation.qmd
+    - part: "Notes"
+      chapters:
+        - notes/separation-of-variables.qmd
+    - part: "Class"
+      chapters:
+        - 01-electromagnetic-forces-and-fields.qmd
+        - 02-vector-calculus.qmd
+        - 03-coulombs-law.qmd
+        - 04-fields-as-force-mediators.qmd
+        - 05-gauss-law.qmd
+        - 06-scalar-potentials.qmd
+        - 07-electrical-energy.qmd
+        - 08-conducting-materials.qmd
+        - 09-multipole-expansion.qmd
+        - 10-non-conducting-materials.qmd
+        - 11-material-interfaces.qmd
+        - 12-poissons-equation.qmd
 
 format:
   html:
