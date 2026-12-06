@@ -22,7 +22,7 @@ website:
         contents:
           - href: /phy416-book/index.html
             text: PHY 416 Electromagnetism
-          - section: "PHY 232 Electromagnetism"
+          - section: "PHY 213 Electromagnetism"
             contents:
               - href: posts/first-physics-book/index.qmd
                 text: Physics beginnings
