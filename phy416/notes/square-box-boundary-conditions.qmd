@@ -1,0 +1,142 @@
+---
+title: "Choosing the Separation Constant from Boundary Conditions"
+subtitle: "A square with grounded top and bottom, and equal potentials on the sides"
+---
+
+## The boundary-value problem
+
+For a square $0<x<a$, $0<y<a$, suppose the potential satisfies Laplace's equation,
+
+$$
+\frac{\partial^2\Phi}{\partial x^2}
++\frac{\partial^2\Phi}{\partial y^2}=0,
+$$
+
+with boundary conditions
+
+$$
+\begin{aligned}
+\Phi(x,0)&=\Phi(x,a)=0,\\
+\Phi(0,y)&=\Phi(a,y)=\Phi_0.
+\end{aligned}
+$$
+
+At the four corners the boundary prescriptions conflict; the solution is understood to satisfy the conditions along the *open* sides, away from the corners.
+
+## Which coordinate should be sinusoidal?
+
+Try a separated solution $\Phi(x,y)=X(x)Y(y)$. Then
+
+$$
+\frac{X''}{X}=-\frac{Y''}{Y}.
+$$
+
+The **horizontal boundaries** ($y=0,a$) are both grounded. We therefore choose the $y$ dependence to vanish at *both* endpoints:
+
+$$
+Y(0)=Y(a)=0.
+$$
+
+A nontrivial sine function can do this, whereas a real hyperbolic or exponential solution of $Y''-k^2Y=0$ cannot have two distinct zeros. Thus choose the sign convention
+
+$$
+\boxed{\frac{X''}{X}=+k^2,\qquad \frac{Y''}{Y}=-k^2}
+\quad (k>0),
+$$
+
+so that
+
+$$
+X''-k^2X=0,\qquad Y''+k^2Y=0.
+$$
+
+The grounded conditions give
+
+$$
+Y_n(y)=\sin(k_n y),\qquad k_n=\frac{n\pi}{a},
+\qquad n=1,2,\ldots,
+$$
+
+while $X_n$ is a combination of exponentials, or equivalently of hyperbolic sine and cosine functions.
+
+**General rule:** Choose sinusoidal dependence along the coordinate whose two bounding sides have *homogeneous* (zero-potential) Dirichlet conditions. Use the other coordinate to accommodate the remaining boundary values.
+
+## Why use a hyperbolic cosine in $x$?
+
+The **vertical boundaries** ($x=0,a$) have the same nonzero potential $\Phi_0$. Each separated mode can be normalized to have equal values at these two sides:
+
+$$
+X_n(x)=
+\frac{\cosh[k_n(x-a/2)]}{\cosh(k_n a/2)}.
+$$
+
+Because $\cosh$ is even about $x=a/2$,
+
+$$
+X_n(0)=X_n(a)=1.
+$$
+
+This exploits the left–right symmetry. Crucially, however, a single product
+$X_n(x)\sin(k_n y)$ is **not constant in $y$** on a vertical side. The constant potential is reproduced only after *superposing* the sine modes.
+
+## Fourier superposition and the solution
+
+Use
+
+$$
+\Phi(x,y)=\sum_{n=1}^\infty C_n
+\frac{\cosh[k_n(x-a/2)]}{\cosh(k_n a/2)}
+\sin(k_n y).
+$$
+
+At either vertical boundary, $X_n=1$, so we require the Fourier sine series
+
+$$
+\Phi_0=\sum_{n=1}^\infty C_n\sin\left(\frac{n\pi y}{a}\right)
+\qquad (0<y<a).
+$$
+
+Its coefficients are
+
+$$
+\begin{aligned}
+C_n&=\frac{2}{a}\int_0^a
+\Phi_0\sin\left(\frac{n\pi y}{a}\right)\,dy\\
+&=\frac{2\Phi_0}{n\pi}\left[1-(-1)^n\right].
+\end{aligned}
+$$
+
+Only odd $n$ remain, yielding
+
+$$
+\boxed{
+\Phi(x,y)=\frac{4\Phi_0}{\pi}
+\sum_{\substack{n=1\\n\ \mathrm{odd}}}^{\infty}
+\frac{1}{n}
+\frac{\cosh\left[\frac{n\pi}{a}(x-a/2)\right]}
+{\cosh(n\pi/2)}
+\sin\left(\frac{n\pi y}{a}\right)
+}.
+$$
+
+The sine factors ensure zero potential at the top and bottom, term by term. The cosine-hyperbolic factors ensure equal amplitudes at the left and right. The Fourier sum ensures that their *total* potential equals the prescribed constant $\Phi_0$ along each vertical side.
+
+## What if the side potentials differ?
+
+Equal left and right potentials make the symmetric $\cosh$ form convenient, but are **not** essential to the choice of separation constant. If the vertical sides have different prescribed functions $f_L(y)$ and $f_R(y)$, the sine dependence in $y$ is still appropriate. For each wavenumber $k_n$, one may use
+
+$$
+X_n(x)=
+L_n\frac{\sinh[k_n(a-x)]}{\sinh(k_n a)}
++
+R_n\frac{\sinh(k_n x)}{\sinh(k_n a)},
+$$
+
+where $L_n$ and $R_n$ are the Fourier sine coefficients of the left and right boundary functions. This interpolates their individual mode amplitudes while keeping the top and bottom grounded.
+
+## Takeaway
+
+- The **zero horizontal boundaries** select sinusoidal dependence in $y$.
+- The remaining equation then gives **exponential or hyperbolic dependence** in $x$.
+- Identical potentials on the vertical sides make a **centered hyperbolic cosine** especially convenient.
+- The *constant* voltage on the vertical sides comes from a **Fourier sine series**, not from the hyperbolic factor alone.
