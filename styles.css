@@ -3,3 +3,10 @@ figure { margin-top: 1.2rem; margin-bottom: 1.2rem; }
 pre.sourceCode { border-radius: 6px; }
 h2 { margin-top: 2rem; }
 
+#quarto-sidebar {
+  overflow-x: auto;
+}
+
+#quarto-sidebar .sidebar-item-text {
+  white-space: nowrap;
+}

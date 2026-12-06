@@ -46,3 +46,5 @@ format:
   html:
     theme: cosmo
     css: styles.css
+    grid:
+      sidebar-width: 320px
