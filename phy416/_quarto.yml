@@ -20,6 +20,7 @@ book:
     - part: "Notes"
       chapters:
         - notes/separation-of-variables.qmd
+        - notes/square-box-boundary-conditions.qmd
     - part: "Class"
       chapters:
         - 01-electromagnetic-forces-and-fields.qmd
