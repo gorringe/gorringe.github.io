@@ -1,0 +1,119 @@
+---
+subtitle: "A simple Euler–Cauchy equation and the origin of logarithmic solutions"
+---
+
+# Solving a Differential Equation with a Logarithmic Solution {.unnumbered}
+
+Consider the ordinary differential equation
+
+$$
+\boxed{\frac{d}{dx}\left(x\frac{dX}{dx}\right)=0.}
+$$
+
+We can solve this equation directly or rewrite it in several useful ways.
+
+## Direct integration
+
+Integrating once gives
+
+$$
+x\frac{dX}{dx}=C_1,
+$$
+
+so, for $x\ne 0$,
+
+$$
+\frac{dX}{dx}=\frac{C_1}{x}.
+$$
+
+A second integration yields the general real-valued solution
+
+$$
+\boxed{X(x)=C_1\ln|x|+C_2,\qquad x\ne 0.}
+$$
+
+Here $C_1$ and $C_2$ are arbitrary constants on either interval $x>0$ or $x<0$.
+
+## Expanding the derivative
+
+The product rule gives the equivalent equation
+
+$$
+\boxed{xX''+X'=0.}
+$$
+
+Dividing by $x$, where $x\ne 0$, gives
+
+$$
+\boxed{X''+\frac{1}{x}X'=0.}
+$$
+
+This is a second-order, linear, homogeneous **Euler–Cauchy equation** with variable coefficients.
+
+## Power-law trial solution
+
+For $x>0$, try a solution of the form $X=x^n$. Substitution gives
+
+$$
+x\,n(n-1)x^{n-2}+nx^{n-1}=n^2x^{n-1}=0.
+$$
+
+Thus the characteristic equation has the repeated root
+
+$$
+n^2=0,\qquad n=0.
+$$
+
+The first solution is $X_1=1$. For a repeated Euler–Cauchy root, a second linearly independent solution is $X_2=\ln x$. Therefore,
+
+$$
+X(x)=C_1+C_2\ln x,\qquad x>0.
+$$
+
+## Changing variables to $t=\ln x$
+
+For $x>0$, introduce $t=\ln x$. By the chain rule,
+
+$$
+x\frac{dX}{dx}=\frac{dX}{dt},
+$$
+
+and hence
+
+$$
+\frac{d}{dx}\left(x\frac{dX}{dx}\right)
+=\frac{1}{x}\frac{d^2X}{dt^2}.
+$$
+
+Our equation becomes
+
+$$
+\frac{d^2X}{dt^2}=0,
+$$
+
+whose general solution is $X=C_1t+C_2=C_1\ln x+C_2$.
+
+## Why $\ln|x|$ rather than $\ln x$?
+
+The real logarithm $\ln x$ is defined only when $x>0$. However,
+
+$$
+\frac{d}{dx}\ln|x|=\frac{1}{x}
+$$
+
+for both $x>0$ and $x<0$. For negative $x$, this follows from
+
+$$
+\frac{d}{dx}\ln(-x)=\frac{1}{-x}(-1)=\frac{1}{x}.
+$$
+
+Thus $\ln|x|$ gives a convenient expression for solutions on either side of zero. The two intervals are separate, and their integration constants need not be the same. If $x$ is a radial coordinate, then $x>0$ and we may simply write $\ln x$.
+
+The differential equation is singular at $x=0$. If $X$ is required to remain finite there, the logarithmic term must vanish. A solution that is differentiable across zero is therefore constant.
+
+## Key points
+
+- Direct integration is the shortest route to the answer.
+- The expanded equation $xX''+X'=0$ is an Euler–Cauchy equation with a repeated root.
+- The substitution $t=\ln x$ transforms it into $d^2X/dt^2=0$.
+- The notation $\ln|x|$ accommodates both positive and negative $x$; for radial coordinates $x>0$, $\ln x$ suffices.

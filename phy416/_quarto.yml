@@ -20,6 +20,7 @@ book:
     - part: "Notes"
       chapters:
         - notes/separation-of-variables.qmd
+        - notes/euler-cauchy-logarithmic-solution.qmd
         - notes/square-box-boundary-conditions.qmd
     - part: "Class"
       chapters:
