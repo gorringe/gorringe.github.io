@@ -1,0 +1,66 @@
+---
+title: "SAMPIC baseline correlations in run 1850"
+subtitle: "PIONEER analysis · Preliminary findings"
+date: 2026-12-19
+date-format: "D MMMM YYYY"
+lightbox: true
+---
+
+**The largest baseline difference follows a chip boundary on 1TAR.** Channels 0–15 have a median baseline of 753.15 mV. The other three chips on the same board range from 737.50 to 740.47 mV. By comparison, the median absolute difference between ping and pong channels on the same strip is only 0.25 mV across the four sensors.
+
+We measured the digitized voltage just before a pulse. This baseline is distinct from the bias voltage applied to the sensor. The data cover 35.29 seconds at 30° in subruns 00000 and 00001, the same sample used in the [correlated noise study](../noise-bursts-1850/index.qmd).
+
+## Where do the offsets occur?
+
+Each row in the figure represents a sensor. Moving left to right follows the hardware channels on its board. Every block of 16 channels corresponds to one SAMPIC chip. Blue circles and orange squares mark the ping and pong channels. The bars show half the distance between the 16th and 84th percentiles of the pulse-by-pulse baseline distribution. They describe the spread of individual measurements.
+
+![Channel baselines grouped by chip. Grey crosses show all-trigger medians where fewer than 100 signal candidates passed the selection.](baseline_map_1850.png){lightbox="true"}
+
+The table gives the median of the usable channel baselines on each chip, in mV. Each channel carries equal weight.
+
+| Sensor | Crate | Board | Usable | Chip 0 | Chip 1 | Chip 2 | Chip 3 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1TAR | 1 | 3 | 58/64 | **753.15** | 740.47 | 737.50 | 739.88 |
+| FEB10 | 1 | 1 | 57/64 | 741.32 | 740.00 | 740.82 | 736.94 |
+| FEB11 | 1 | 2 | 53/64 | 737.93 | 736.75 | 736.50 | 736.93 |
+| FEB14 | 0 | 0 | 62/64 | 744.28 | 743.02 | 743.28 | 739.63 |
+
+All 16 chips had the same programmed baseline reference of 750 mV in both subruns. The offset on 1TAR chip 0 persisted across subruns (753.11 and 753.15 mV) and under a tighter signal selection (753.15 mV). FEB10 and FEB14 also show a smaller step down on chip 3.
+
+Each sensor has its own board, and FEB14 is the only sensor in this comparison on crate 0. We can compare chips within a board directly. The present data cannot separate a crate effect from sensor or board differences.
+
+## How closely do ping and pong agree?
+
+The horizontal axis now follows **physical strip number**. Each strip connects to an even-numbered channel (ping) and its odd-numbered partner (pong). For each channel we independently estimated its median baseline from all accepted signals. We then subtracted ping from pong. A positive bar means that pong sits higher. No matching of consecutive triggers was required.
+
+![Pong minus ping in mV. Grey bands identify pairs with insufficient signal statistics on at least one channel.](baseline_pairs_1850.png){lightbox="true"}
+
+Both channels passed the statistics requirement on 104 of 128 strips. The median signed difference was +0.017 mV. The median absolute difference was 0.254 mV, and the largest was 1.43 mV. The near-zero signed median gives little evidence of a common offset between ping and pong. Individual pairs can still differ appreciably.
+
+## Choosing the pre-pulse samples
+
+We read the corrected SAMPIC waveforms directly from the MIDAS BD00 banks. Sample numbering starts at zero. **Sample 0 differed by more than 10 mV from the pre-pulse mean in 1.46% of selected traces.** We excluded it and averaged samples 1–6. Dropping sample 1 as well changed the channel medians by a median absolute 0.02 mV.
+
+![The first two columns show pulse shapes and an expanded view of the early samples. Gold marks the baseline window. The last column compares the channel medians in the two subruns.](baseline_checks_1850.png){lightbox="true"}
+
+To suppress oscillatory pickup and select a dominant negative pulse, we applied the following cuts.
+
+- Estimate the initial level from the median of samples 1–6. Require a depth of at least 20 mV and a minimum at sample 12–29.
+- Require one downward crossing of half depth, with 4–20 samples below that level and none in samples 1–7. The positive excursion must remain below 65% of the negative depth.
+- Require a range of at most 12 mV in samples 1–6 and a difference of at most 5 mV between the means of samples 1–3 and 4–6.
+
+These cuts selected 634,054 signal candidates. We used the median of the six-sample means for each channel and required at least 100 candidates for hardware comparisons. The 26 channels below that threshold remain in the channel table. The tighter cross-check required a depth of at least 30 mV and a minimum at sample 16 or later.
+
+## Open questions
+
+The chip dependence is reproducible. Its cause remains open. The signal selection favors quiet pre-pulse regions and does not independently identify particle tracks. A useful next test is to compare baseline offsets with the effective discriminator thresholds and the fraction of raw hits retained in the pulse-height histograms. That comparison should include the channels with too few accepted pulses for this study.
+
+## Notebook and results
+
+[View the executed Python notebook on GitHub](https://github.com/gorringe/gorringe.github.io/blob/main/notebooks/baseline_1850.ipynb) · [Download the notebook](https://raw.githubusercontent.com/gorringe/gorringe.github.io/main/notebooks/baseline_1850.ipynb)
+
+The notebook includes the figures and MIDAS reader. To rerun it, install NumPy, Matplotlib and LZ4 in Python 3 and place `run01850_00000.mid.lz4` and `run01850_00001.mid.lz4` in the working directory. The raw files are not included.
+
+[Seven-page report with distributions for all 128 strip pairs](baseline_report_1850.pdf)
+
+[Channel measurements](baseline_channels_1850.csv) · [Ping and pong comparisons](baseline_pairs_1850.csv) · [Board and chip summaries](baseline_hardware_1850.csv)
