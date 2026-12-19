@@ -23,11 +23,35 @@ Within each sensor we grouped consecutive selected windows separated by at most 
 
 ![Window starts by strip, ping and pong counts, and short gaps](burst_map_1850.png){lightbox="true"}
 
+### How to read the window plots
+
+**Left — window starts by strip.** Each dot marks the start of one selected SAMPIC waveform, about 30 ns long. The horizontal axis gives time since the start of the recording. The vertical axis identifies the strip. Blue and orange distinguish the two readout channels (ping and pong). The vertical line marks the subrun boundary. This plot shows individual windows **before** the 1 µs grouping.
+
+**Middle — counts by strip.** The bars count selected windows over the whole recording, separately for ping and pong. The horizontal scale is logarithmic above one count.
+
+**Right — consecutive gaps.** Sort the selected windows on each sensor by start time, across all its strips. Each entry measures the wait from one start to the very next. For starts at 0, 5 and 12 ns, this histogram records 5 and 7 ns. An all-pairs correlation would also include 12 ns. The bins have unequal widths and show counts per bin. Gaps longer than 1 ms are omitted.
+
+**All 78 gaps shorter than 10 ns joined different strips** on the same sensor (16 on 1TAR, 1 on FEB10, 3 on FEB11 and 58 on FEB14). These overlapping windows are consistent with prompt coincidences. Their timing alone cannot identify the electrical source.
+
+Gaps up to and including 1 µs connect windows within an episode. Because the rule applies to each successive gap, an episode can span more than 1 µs. Longer gaps run from the last window of one episode to the first of the next.
+
 ## Do separate episodes recur?
 
-The left column counts episode starts in 100 ms bins. The middle column compares all pairs of episode starts on the same sensor with independent uniform arrivals over the recorded interval. Both same-strip and different-strip contributions are possible. The right column tests for periodic repetition using a Fourier transform of 1 ms counts.
-
 ![Episode timing, pair correlation and Fourier power](burst_timing_1850.png){lightbox="true"}
+
+### How to read the episode plots
+
+**Left — counts in 100 ms bins.** Each episode contributes once, at the start of its first window. Five simultaneous strips on a sensor therefore count as one episode. The vertical line marks the subrun boundary.
+
+**Middle — pair correlation.** Each pair of distinct episodes on the same sensor contributes its start-to-start separation. We divide the number of pairs in each lag bin by the expected number for the same total episode count distributed independently and uniformly over 35.29 s. A ratio of one agrees with that reference. Values above one indicate an excess. We omit bins with fewer than three expected pairs. This calculation pools all strips on a sensor and cannot distinguish repeated activity on one strip from activity on different strips. It does not compare different sensors.
+
+**Right — Fourier power.** We use the same episode starts as the left plot, binned at **1 ms** to retain faster variations. The horizontal axis measures how often the episode rate repeats, in Hz. A 50 Hz peak would mean a 20 ms repetition period. The 35.29 s recording sets the frequency spacing of 0.0283 Hz, and 1 ms sampling sets the upper limit of 500 Hz. The roughly 100 MHz oscillation within an individual waveform is measured separately.
+
+The vertical axis shows squared Fourier amplitude divided by the number of episodes. Independent uniform arrivals give mean power near one. The dashed orange line marks the 95th percentile of the largest peak anywhere in a simulated sensor spectrum. The scan p-value estimates how often a random spectrum produced a peak at least as high as the observed maximum.
+
+### Clustering and periodicity
+
+**FEB14 shows short-time clustering without a demonstrated periodic repetition rate.** In the 1–100 µs range, the pair counts exceed the uniform-arrival prediction. That time range lies well below the Fourier analysis’s shortest resolvable period of 2 ms. Randomly timed clusters can also produce an excess of close pairs without a regular repetition period.
 
 | FEB14 separation | Episode pairs | Random expectation | Observed / expected |
 |---|---:|---:|---:|
@@ -54,6 +78,10 @@ The short triggered windows contain only a few cycles. Ringing, pulse contaminat
 2. Repeat the pair analysis without strips 18 and 25 and compare with a reference that preserves slow rate changes.
 3. Check timing alignment before testing coincidences across sensor planes.
 
-## Results tables
+## Notebook and results
+
+[View the executed Python notebook on GitHub](https://github.com/gorringe/gorringe.github.io/blob/main/notebooks/noise_bursts_1850.ipynb) · [Download the notebook](https://raw.githubusercontent.com/gorringe/gorringe.github.io/main/notebooks/noise_bursts_1850.ipynb)
+
+The saved figures and results can be read without the detector data. To rerun the analysis, place `run01850_00000.mid.lz4` and `run01850_00001.mid.lz4` in the notebook working directory. The notebook includes the MIDAS reader. It requires Python 3, NumPy, SciPy, Matplotlib and LZ4. The raw files are not included.
 
 [Sensor summary](burst_summary_1850.csv) · [Strip counts and timing](burst_strips_1850.csv) · [Hardware channel statistics](burst_channels_1850.csv)
