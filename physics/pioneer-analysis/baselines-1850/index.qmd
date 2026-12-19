@@ -10,6 +10,8 @@ lightbox: true
 
 We measured the digitized voltage just before a pulse. This baseline is distinct from the bias voltage applied to the sensor. The data cover 35.29 seconds at 30° in subruns 00000 and 00001, the same sample used in the [correlated noise study](../noise-bursts-1850/index.qmd).
 
+See the [run 1913 comparison](../baselines-1913/index.qmd) for changes on the same channels.
+
 ## Where do the offsets occur?
 
 Each row in the figure represents a sensor. Moving left to right follows the hardware channels on its board. Every block of 16 channels corresponds to one SAMPIC chip. Blue circles and orange squares mark the ping and pong channels. The bars show half the distance between the 16th and 84th percentiles of the pulse-by-pulse baseline distribution. They describe the spread of individual measurements.
