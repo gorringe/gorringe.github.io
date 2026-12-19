@@ -1,0 +1,59 @@
+---
+title: "Correlated noise bursts in run 1850"
+subtitle: "PIONEER analysis · Preliminary findings"
+date: 2026-12-19
+date-format: "D MMMM YYYY"
+lightbox: true
+---
+
+**FEB14 showed an excess of noise episodes separated by 1–100 µs.** On 1TAR, FEB10 and FEB11 we found little evidence of clustering above 1 µs in this sample. Below 1 µs, 1TAR and FEB14 both showed clear coincidences across strips.
+
+We studied 35.29 seconds of triggered SAMPIC waveforms at 30° in subruns 00000 and 00001. The sample covers 128 strips and 256 ping-pong channels. The roughly 100 MHz oscillation describes the waveform within a trigger. The burst study asks how often separate triggers recur.
+
+## What clustered?
+
+| Sensor | Selected windows | Episodes | Multi-strip episodes | Gaps ≤1 µs | Expected random gaps |
+|---|---:|---:|---:|---:|---:|
+| 1TAR | 505 | 467 | 31 | 38 | 0.0072 |
+| FEB10 | 103 | 102 | 1 | 1 | 0.0003 |
+| FEB11 | 323 | 320 | 3 | 3 | 0.0029 |
+| FEB14 | 3,341 | 3,271 | 61 | 70 | 0.316 |
+
+Within each sensor we grouped consecutive selected windows separated by at most 1 µs into one episode. A group can contain several short gaps. All 61 FEB14 groups with multiple windows involved multiple strips. No FEB14 strip had successive selected windows within 1 µs.
+
+![Window starts by strip, ping and pong counts, and short gaps](burst_map_1850.png){lightbox="true"}
+
+## Do separate episodes recur?
+
+The left column counts episode starts in 100 ms bins. The middle column compares all pairs of episode starts on the same sensor with independent uniform arrivals over the recorded interval. Both same-strip and different-strip contributions are possible. The right column tests for periodic repetition using a Fourier transform of 1 ms counts.
+
+![Episode timing, pair correlation and Fourier power](burst_timing_1850.png){lightbox="true"}
+
+| FEB14 separation | Episode pairs | Random expectation | Observed / expected |
+|---|---:|---:|---:|
+| 1–10 µs | 15 | 2.73 | 5.5 |
+| 10–100 µs | 91 | 27.28 | 3.3 |
+
+For each sensor we compared the strongest Fourier peak with the largest peaks in 499 simulations of uniformly timed episodes. No peak passed the four-sensor significance threshold of 0.0125. FEB14’s strongest component was at 0.028 Hz, just one cycle over the recording. A changing rate could produce this feature.
+
+**FEB14 strips 18 and 25** contributed 2,165 of 3,341 selected windows (64.8%), all on their pong channels, 27 and 13 respectively. Strip 18 recorded 227, 267, 279, 181 and 131 candidates in five equal intervals of 7.058 seconds. Its decline persisted under tighter amplitude and frequency cuts. This concentration warrants a check of channel response and triggering.
+
+## Selection and limitations
+
+We used raw BD00 records to avoid the reconstructed pulse-height threshold. After dropping samples 0 and 1, we required a 4–16 mV negative excursion relative to the mean of samples 2–6 and a 9–26 mV peak-to-peak range. A sinusoid in the 80–145 MHz band had to explain at least 55% of the variance. Each third of the trace had to span at least 45% of its full range. We vetoed a window if a ≥20 mV negative pulse or ≥30 mV swing started within 50 ns on the same sensor.
+
+The short triggered windows contain only a few cycles. Ringing, pulse contamination, retriggering, dead time and channel thresholds may affect these results. The veto can also remove genuine shared disturbances. The observations establish correlations among selected records, leaving the electrical source open.
+
+![Examples of selected waveforms. Orange curves show the fitted sinusoids.](burst_examples_1850.png){lightbox="true"}
+
+[Selection sensitivity](burst_selection_1850.csv) · [Ping and pong time plots for every strip](burst_channels_1850.pdf)
+
+## Open questions and next tests
+
+1. Separate FEB14 pairs at 1–100 µs into same strip, different strips on one SAMPIC chip, and different chips.
+2. Repeat the pair analysis without strips 18 and 25 and compare with a reference that preserves slow rate changes.
+3. Check timing alignment before testing coincidences across sensor planes.
+
+## Results tables
+
+[Sensor summary](burst_summary_1850.csv) · [Strip counts and timing](burst_strips_1850.csv) · [Hardware channel statistics](burst_channels_1850.csv)

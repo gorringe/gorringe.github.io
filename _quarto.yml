@@ -34,6 +34,10 @@ website:
               - posts/what-is-energy/index.qmd
               - posts/jars-of-charge/index.qmd
               - posts/batteries-and-resistors/index.qmd
+          - section: "PIONEER analysis"
+            contents:
+              - href: physics/pioneer-analysis/noise-bursts-1850/index.qmd
+                text: "Correlated noise bursts"
       - href: fiction/index.qmd
         text: Fiction
 
