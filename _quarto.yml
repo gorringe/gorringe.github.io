@@ -38,10 +38,8 @@ website:
             contents:
               - href: physics/pioneer-analysis/noise-bursts-1850/index.qmd
                 text: "Correlated noise bursts"
-              - href: physics/pioneer-analysis/baselines-1850/index.qmd
-                text: "Baselines · Run 1850"
-              - href: physics/pioneer-analysis/baselines-1913/index.qmd
-                text: "Baselines · 1913 vs 1850"
+              - href: physics/pioneer-analysis/baseline-voltage-correlations/index.qmd
+                text: "Baseline voltage correlations"
       - href: fiction/index.qmd
         text: Fiction
 
